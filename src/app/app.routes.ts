@@ -8,23 +8,22 @@ export const routes: Routes = [
     },
     {
         path: 'dashboard',
-        loadComponent: () => import('./features/dashboard/dashboard.component').then(m => m.DashboardComponent)
+        loadComponent: () => import('./dashboard/dashboard.component').then(m => m.DashboardComponent)
     },
     {
         path: 'brainstorming',
-        loadComponent: () => import('./features/brainstorming/brainstorming.component').then(m => m.BrainstormingComponent)
+        loadComponent: () => import('./pages/brainstorming/brainstorming.component').then(m => m.BrainstormingComponent)
     },
     {
         path: 'delivery-metrics',
-        loadComponent: () => import('./features/delivery-metrics/delivery-metrics.component').then(m => m.DeliveryMetricsComponent)
+        loadComponent: () => import('./pages/delivery-metrics/delivery-metrics.component').then(m => m.DeliveryMetricsComponent)
     },
     {
         path: 'kanban',
-        loadComponent: () => import('./features/kanban/kanban.component').then(m => m.KanbanComponent)
+        loadComponent: () => import('./pages/kanban/kanban.component').then(m => m.KanbanComponent)
     },
     {
         path: 'workload',
-        loadComponent: () => import('./features/workload/workload.component').then(m => m.WorkloadComponent)
+        loadComponent: () => import('./pages/workload/workload.component').then(m => m.WorkloadComponent)
     }
 ];
-
