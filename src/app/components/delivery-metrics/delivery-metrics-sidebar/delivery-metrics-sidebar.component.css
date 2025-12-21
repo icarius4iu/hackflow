@@ -1,0 +1,17 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    width: 256px;
+    border-right: 1px solid theme('colors.gray.200');
+    background-color: theme('colors.card-light');
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.dark :host {
+    border-right-color: theme('colors.gray.800');
+    background-color: theme('colors.card-dark');
+}
+
+.font-variation-fill {
+  font-variation-settings: 'FILL' 1;
+}

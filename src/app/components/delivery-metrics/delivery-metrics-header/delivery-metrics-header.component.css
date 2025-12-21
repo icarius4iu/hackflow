@@ -1,0 +1,22 @@
+:host {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 1.5rem; 
+    border-bottom: 1px solid theme('colors.gray.200');
+    background-color: theme('colors.card-light');
+    flex-shrink: 0;
+    z-index: 10;
+}
+
+.dark :host {
+    border-bottom-color: theme('colors.gray.800');
+    background-color: theme('colors.card-dark');
+}
+
+@media (min-width: 768px) {
+    :host {
+        padding: 0 2.5rem;
+    }
+}

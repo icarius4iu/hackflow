@@ -15,10 +15,6 @@ export const routes: Routes = [
         loadComponent: () => import('./pages/brainstorming/brainstorming.component').then(m => m.BrainstormingComponent)
     },
     {
-        path: 'delivery',
-        loadComponent: () => import('./pages/delivery/delivery.component').then(m => m.DeliveryComponent)
-    },
-    {
         path: 'delivery-metrics',
         loadComponent: () => import('./pages/delivery-metrics/delivery-metrics.component').then(m => m.DeliveryMetricsComponent)
     },
