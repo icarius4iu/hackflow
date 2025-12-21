@@ -1,0 +1,14 @@
+:host {
+  display: block;
+  flex: 1; /* Grow to fill available space */
+  position: relative;
+  background-color: #101522; /* background-dark */
+  background-image: radial-gradient(#282c39 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  cursor: grab;
+  overflow: hidden; /* Ensure internal elements don't cause overflow */
+}
+
+:host:active {
+  cursor: grabbing;
+}

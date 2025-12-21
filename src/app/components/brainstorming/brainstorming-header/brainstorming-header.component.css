@@ -1,0 +1,113 @@
+:host {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 64px;
+    padding: 0 24px;
+    background-color: #1e2230; /* surface-dark */
+    border-bottom: 1px solid #282c39; /* surface-lighter */
+    flex-shrink: 0;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: #275af1; /* primary */
+}
+
+.logo-text {
+    font-size: 1.125rem; 
+    font-weight: bold;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+}
+
+.divider {
+    height: 24px;
+    width: 1px;
+    background-color: #282c39; /* surface-lighter */
+    margin: 0 0.5rem;
+}
+
+.session-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.brainstorming-badge {
+    background-color: rgba(39, 90, 241, 0.2); /* primary/20 */
+    color: #275af1; /* primary */
+    padding: 2px 8px;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.team-name {
+    color: #94a3b8; /* slate-400 */
+    font-size: 0.875rem;
+}
+
+.actions-container {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.save-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: #94a3b8; /* slate-400 */
+}
+
+.save-status .material-symbols-outlined {
+    font-size: 1rem;
+}
+
+.save-button {
+    display: flex;
+    min-width: 84px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    height: 36px;
+    padding: 0 1rem;
+    background-color: #275af1; /* primary */
+    color: white;
+    font-size: 0.875rem;
+    font-weight: bold;
+    line-height: 1.25;
+    letter-spacing: 0.015em;
+    box-shadow: 0 4px 6px -1px rgba(39, 90, 241, 0.2), 0 2px 4px -2px rgba(39, 90, 241, 0.2);
+    transition: background-color 0.2s;
+}
+
+.save-button:hover {
+    background-color: #1c4ed8; /* darker primary */
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 9999px;
+    border: 2px solid #282c39; /* surface-lighter */
+}

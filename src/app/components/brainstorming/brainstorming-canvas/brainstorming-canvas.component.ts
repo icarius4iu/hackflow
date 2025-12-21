@@ -7,6 +7,7 @@ import { StickyNoteComponent } from '../sticky-note/sticky-note.component';
   selector: 'app-brainstorming-canvas',
   imports: [CommonModule, StickyNoteComponent],
   templateUrl: './brainstorming-canvas.component.html',
+  styleUrls: ['./brainstorming-canvas.component.css'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BrainstormingCanvasComponent {}

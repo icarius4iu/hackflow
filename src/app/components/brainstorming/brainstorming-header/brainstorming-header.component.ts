@@ -6,6 +6,7 @@ import { CommonModule } from '@angular/common';
   selector: 'app-brainstorming-header',
   imports: [CommonModule],
   templateUrl: './brainstorming-header.component.html',
+  styleUrls: ['./brainstorming-header.component.css'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BrainstormingHeaderComponent {}

@@ -1,72 +1,69 @@
-<!-- Sidebar (Left) -->
-<aside class="w-72 bg-surface-dark border-r border-[#282c39] flex flex-col justify-between shrink-0 z-40 shadow-xl">
-<div class="flex flex-col h-full overflow-y-auto no-scrollbar p-4 gap-6">
-<!-- Session Info -->
-<div>
-<h3 class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-4">Session Info</h3>
-<div class="p-4 rounded-xl bg-surface-lighter border border-slate-700/50">
-<div class="flex items-center gap-3 mb-2">
-<span class="material-symbols-outlined text-primary">timer</span>
-<span class="text-sm font-medium">Time Remaining</span>
+<div class="sidebar-content">
+    <!-- Session Info -->
+    <div class="session-section">
+        <h3 class="section-title">SESSION INFO</h3>
+        <div class="time-remaining-card">
+            <div class="card-header">
+                <span class="material-symbols-outlined">timer</span>
+                <span>Time Remaining</span>
+            </div>
+            <div class="time-display">
+                <div class="time-block">
+                    <span class="time-value">02</span>
+                    <span class="time-label">HRS</span>
+                </div>
+                <div class="time-block">
+                    <span class="time-value">45</span>
+                    <span class="time-label">MIN</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Participants -->
+    <div class="session-section">
+        <div class="section-header">
+            <h3 class="section-title">PARTICIPANTS (5)</h3>
+            <button class="add-participant-btn">
+                <span class="material-symbols-outlined">person_add</span>
+            </button>
+        </div>
+        <div class="participants-list">
+             <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1qrwakRBZaYGwa1HP5EmnTAsHv-ri-ytj3vBd0Cyfq6KR0XjyIdqki218TcGOD8GK0DdrVNKVfWITpIU4HLxtNcAeWjGh4L30KqQYI5pHLkMhnXHM8yq8nTIBpGY9hLDiMK9sp2NHqTI1nlp-XnyGJ2RFCTsJ7IKmaSq_hBYRjuZh-JK9OuOz2oiT4kW2PEoXEQc8r0GBOIGKe19o_iejcJGLuUV-jD5WAvLqhWAmex5ZQIMKhUruCWaMfP79b-nlpgUTKUZkSrPt" alt="Participant 1" class="avatar">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuCUqk8viKWLPZq5YMRnqlolEed86GzgcIg6qHZ8sCD3WRx3uiz8RWXDeui__DIRVvC2SMq5PSYNUxSnGDcSWZebeIJY3GsBRFwgT1YZi6crhHamx6zVgQvWvdIb31lE0NPlhVC-OjmRFvU1bY06wkzGlKfUg-7u8slB65Z4V9p2GHXkF-tXFKBNkcmqgAQDEwtt9WDkvtiwriES2TmEQ1TAjXAlk3ffcpAIHw_h_Uzrb1_A-k7TAxQA99PtXQZQYx75ry4Aj27nRG" alt="Participant 2" class="avatar">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt-UAWGNvK0o2GmCx_3AIYfJbgNMVeEVwU7K0ta4wDrXcu87WX7kzMR8eChUNIIS-DUc-zEGCYkKc7uzOLZOmLWsd7Dn45avQRrFP1Q_VX01ZatwU_R-L1qdsYFV9wwOpYUmbBZwmLRhGmAZ-sHbSnYZnUK11a4b7DkEPSsQnWIbghutpZgaqpg-cf3etcsS1VEfflbRL-613jZK8vbednQiJFnDJKEf71p3XZTEC2Ufq9tGLaezmrB5DNt7d0zwuYnkCZ0zq-5zru" alt="Participant 3" class="avatar">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeeoMMZy40PIWgLO-mn-nUERSwhXAWgXAyzBT4a6rYZHLlw8CSWzrtttTRQS9bfAzjb9zvK64qlEt5V0nlZ4OavJ_8PnmaRbXOIM1I0pQpHAJ9-KMcjm2sXARQGhtBfPPMQUBc1YZTVfrZWYjmZSQfCxgoxwNyBOoB9MqEqfLOelg_nOpuImKz_IaYwWxbSLz69WHEdRjWuOXWB93GiGueXBzydPJb_7nsmaTsczbektosk--B8EdkOEbgXTkyA5KMrPUsoAlAzQ-Y" alt="Participant 4" class="avatar">
+            <div class="avatar-plus">+1</div>
+        </div>
+    </div>
+
+    <!-- Voting Status -->
+    <div class="session-section">
+        <h3 class="section-title">VOTING STATUS</h3>
+        <div class="voting-card">
+            <div class="card-header">
+                <span>My Votes</span>
+                <span class="votes-count">3 / 5</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" style="width: 60%;"></div>
+            </div>
+            <p class="voting-notes">2 votes remaining. Click on dots to vote.</p>
+        </div>
+    </div>
+
+    <!-- Mini Map -->
+    <div class="session-section-map">
+        <h3 class="section-title">MINI MAP</h3>
+        <div class="mini-map-card">
+             <div class="minimap-view"></div>
+        </div>
+    </div>
 </div>
-<div class="flex gap-2">
-<div class="flex-1 bg-background-dark rounded p-2 text-center">
-<span class="block text-xl font-bold font-mono">02</span>
-<span class="text-[10px] text-slate-500 uppercase">Hrs</span>
+
+<div class="sidebar-footer">
+     <button class="canvas-settings-btn">
+        <span class="material-symbols-outlined">settings</span>
+        <span>Canvas Settings</span>
+    </button>
 </div>
-<div class="flex-1 bg-background-dark rounded p-2 text-center">
-<span class="block text-xl font-bold font-mono">45</span>
-<span class="text-[10px] text-slate-500 uppercase">Min</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Participants -->
-<div>
-<div class="flex items-center justify-between mb-3">
-<h3 class="text-slate-400 text-xs font-bold uppercase tracking-wider">Participants (5)</h3>
-<button class="text-primary hover:text-white transition-colors"><span class="material-symbols-outlined text-sm">person_add</span></button>
-</div>
-<div class="flex flex-col gap-3">
-<!-- Avatar Group reused visually -->
-<div class="flex -space-x-3 overflow-hidden py-2 pl-1">
-<img alt="Team member portrait" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark object-cover" data-alt="Team member portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1qrwakRBZaYGwa1HP5EmnTAsHv-ri-ytj3vBd0Cyfq6KR0XjyIdqki218TcGOD8GK0DdrVNKVfWITpIU4HLxtNcAeWjGh4L30KqQYI5pHLkMhnXHM8yq8nTIBpGY9hLDiMK9sp2NHqTI1nlp-XnyGJ2RFCTsJ7IKmaSq_hBYRjuZh-JK9OuOz2oiT4kW2PEoXEQc8r0GBOIGKe19o_iejcJGLuUV-jD5WAvLqhWAmex5ZQIMKhUruCWaMfP79b-nlpgUTKUZkSrPt"/>
-<img alt="Team member portrait" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark object-cover" data-alt="Team member portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuCUqk8viKWLPZq5YMRnqlolEed86GzgcIg6qHZ8sCD3WRx3uiz8RWXDeui__DIRVvC2SMq5PSYNUxSnGDcSWZebeIJY3GsBRFwgT1YZi6crhHamx6zVgQvWvdIb31lE0NPlhVC-OjmRFvU1bY06wkzGlKfUg-7u8slB65Z4V9p2GHXkF-tXFKBNkcmqgAQDEwtt9WDkvtiwriES2TmEQ1TAjXAlk3ffcpAIHw_h_Uzrb1_A-k7TAxQA99PtXQZQYx75ry4Aj27nRG"/>
-<img alt="Team member portrait" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark object-cover" data-alt="Team member portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt-UAWGNvK0o2GmCx_3AIYfJbgNMVeEVwU7K0ta4wDrXcu87WX7kzMR8eChUNIIS-DUc-zEGCYkKc7uzOLZOmLWsd7Dn45avQRrFP1Q_VX01ZatwU_R-L1qdsYFV9wwOpYUmbBZwmLRhGmAZ-sHbSnYZnUK11a4b7DkEPSsQnWIbghutpZgaqpg-cf3etcsS1VEfflbRL-613jZK8vbednQiJFnDJKEf71p3XZTEC2Ufq9tGLaezmrB5DNt7d0zwuYnkCZ0zq-5zru"/>
-<img alt="Team member portrait" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark object-cover" data-alt="Team member portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeeoMMZy40PIWgLO-mn-nUERSwhXAWgXAyzBT4a6rYZHLlw8CSWzrtttTRQS9bfAzjb9zvK64qlEt5V0nlZ4OavJ_8PnmaRbXOIM1I0pQpHAJ9-KMcjm2sXARQGhtBfPPMQUBc1YZTVfrZWYjmZSQfCxgoxwNyBOoB9MqEqfLOelg_nOpuImKz_IaYwWxbSLz69WHEdRjWuOXWB93GiGueXBzydPJb_7nsmaTsczbektosk--B8EdkOEbgXTkyA5KMrPUsoAlAzQ-Y"/>
-<div class="flex items-center justify-center h-10 w-10 rounded-full ring-2 ring-background-dark bg-surface-lighter text-xs font-medium text-white">+1</div>
-</div>
-</div>
-</div>
-<!-- Voting Status -->
-<div>
-<h3 class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-3">Voting Status</h3>
-<div class="bg-surface-lighter rounded-lg p-3 border border-slate-700/50">
-<div class="flex justify-between items-center mb-2">
-<span class="text-sm font-medium">My Votes</span>
-<span class="text-xs bg-primary text-white px-2 py-0.5 rounded-full">3 / 5</span>
-</div>
-<div class="w-full bg-background-dark rounded-full h-2">
-<div class="bg-primary h-2 rounded-full" style="width: 60%"></div>
-</div>
-<p class="text-xs text-slate-500 mt-2">2 votes remaining. Click on dots to vote.</p>
-</div>
-</div>
-<!-- Mini Map -->
-<div class="mt-auto">
-<h3 class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-3">Mini Map</h3>
-<div class="aspect-video bg-background-dark rounded-lg border border-slate-700/50 relative overflow-hidden p-2">
-<!-- Simulated minimap elements -->
-<div class="absolute top-2 left-2 w-8 h-6 bg-slate-700 rounded-sm opacity-50"></div>
-<div class="absolute top-2 right-4 w-8 h-6 bg-slate-700 rounded-sm opacity-50"></div>
-<div class="absolute bottom-4 left-10 w-10 h-8 bg-primary/40 rounded-sm border border-primary"></div> <!-- Viewport -->
-</div>
-</div>
-</div>
-<div class="p-4 border-t border-[#282c39]">
-<button class="flex w-full items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-[#282c39] transition-colors">
-<span class="material-symbols-outlined">settings</span>
-<span class="text-sm font-medium">Canvas Settings</span>
-</button>
-</div>
-</aside>

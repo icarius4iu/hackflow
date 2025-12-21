@@ -1,46 +1,38 @@
-<!-- Floating Toolbar -->
-<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-4 bg-surface-lighter/90 backdrop-blur-md border border-slate-600/50 px-6 py-3 rounded-2xl shadow-2xl z-50">
-<button class="flex flex-col items-center gap-1 group hover:-translate-y-1 transition-transform">
-<div class="size-10 rounded-lg bg-slate-700 flex items-center justify-center group-hover:bg-primary transition-colors text-white shadow-lg">
-<span class="material-symbols-outlined">sticky_note_2</span>
+<div class="toolbar-group">
+    <button class="toolbar-button">
+        <div class="button-icon-wrapper active">
+            <span class="material-symbols-outlined">sticky_note_2</span>
+        </div>
+        <span class="button-label">Problem</span>
+    </button>
+    <button class="toolbar-button">
+        <div class="button-icon-wrapper">
+            <span class="material-symbols-outlined">lightbulb</span>
+        </div>
+        <span class="button-label">Solution</span>
+    </button>
 </div>
-<span class="text-[10px] font-medium text-slate-400 group-hover:text-white">Problem</span>
-</button>
-<button class="flex flex-col items-center gap-1 group hover:-translate-y-1 transition-transform">
-<div class="size-10 rounded-lg bg-slate-700 flex items-center justify-center group-hover:bg-emerald-600 transition-colors text-white shadow-lg">
-<span class="material-symbols-outlined">lightbulb</span>
+
+<div class="toolbar-divider"></div>
+
+<div class="toolbar-group">
+    <button class="toolbar-button">
+        <div class="button-icon-wrapper">
+            <span class="material-symbols-outlined">gesture</span>
+        </div>
+        <span class="button-label">Draw</span>
+    </button>
+    <button class="toolbar-button">
+        <div class="button-icon-wrapper">
+            <span class="material-symbols-outlined">timeline</span>
+        </div>
+        <span class="button-label">Connect</span>
+    </button>
 </div>
-<span class="text-[10px] font-medium text-slate-400 group-hover:text-white">Solution</span>
+
+<div class="toolbar-divider"></div>
+
+<button class="finish-voting-button">
+    <span class="material-symbols-outlined">check_circle</span>
+    <span>Finish Voting</span>
 </button>
-<div class="w-px h-10 bg-slate-700 mx-2"></div>
-<button class="flex flex-col items-center gap-1 group hover:-translate-y-1 transition-transform">
-<div class="size-10 rounded-lg bg-slate-700 flex items-center justify-center group-hover:bg-indigo-600 transition-colors text-white shadow-lg">
-<span class="material-symbols-outlined">gesture</span>
-</div>
-<span class="text-[10px] font-medium text-slate-400 group-hover:text-white">Draw</span>
-</button>
-<button class="flex flex-col items-center gap-1 group hover:-translate-y-1 transition-transform">
-<div class="size-10 rounded-lg bg-slate-700 flex items-center justify-center group-hover:bg-indigo-600 transition-colors text-white shadow-lg">
-<span class="material-symbols-outlined">polyline</span>
-</div>
-<span class="text-[10px] font-medium text-slate-400 group-hover:text-white">Connect</span>
-</button>
-<div class="w-px h-10 bg-slate-700 mx-2"></div>
-<button class="h-10 px-5 rounded-lg bg-primary hover:bg-blue-600 text-white font-bold text-sm shadow-lg shadow-primary/30 transition-all hover:scale-105 active:scale-95 flex items-center gap-2">
-<span class="material-symbols-outlined text-lg">check_circle</span>
-                    Finish Voting
-                </button>
-</div>
-<!-- Zoom Controls -->
-<div class="absolute bottom-8 right-8 flex flex-col gap-2 bg-surface-lighter border border-slate-700 rounded-lg p-1 shadow-lg">
-<button class="size-8 flex items-center justify-center hover:bg-slate-700 rounded text-slate-300 transition-colors">
-<span class="material-symbols-outlined text-sm">add</span>
-</button>
-<button class="size-8 flex items-center justify-center hover:bg-slate-700 rounded text-slate-300 transition-colors">
-<span class="material-symbols-outlined text-sm">remove</span>
-</button>
-</div>
-<!-- Keyboard Hint -->
-<div class="absolute bottom-8 left-8 text-xs text-slate-600 pointer-events-none select-none">
-                Space + Drag to pan
-            </div>
