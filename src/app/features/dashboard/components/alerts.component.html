@@ -1,0 +1,75 @@
+<div
+    class="flex flex-col h-full rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+    <!-- Card Header with Image -->
+    <div class="bg-cover bg-center h-32 relative flex flex-col justify-end p-4"
+        data-alt="Abstract dark pattern with blue gradients"
+        style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7WsSuirgNAsMTS1_FV3A30Jk-0k7xuI0wsjY_Bl9f4WK8-wjy2w2QKDT_qOxN0BCOSBDcf_guVU-7jFBUEV7ZCAXMpzapJnpxPmcOS9fPGWD2vSNSpMYuQrOvrXyKnyd3AVHxLYci9nhrxrCWQotjxmRkzZvswkXlgFpHO-QglixcjggpfGzuMu-X6qMdES3NMIhzVhFntdaVdtxx9fD0x8-HKSSIv_OaN0E_Us6jXf-hnUKGyD5QHRLjk71lTOGcb3VWsiLrs_da");'>
+        <h3 class="text-white text-xl font-bold relative z-10">Alerts &amp; Updates</h3>
+        <p class="text-slate-200 text-xs font-medium relative z-10">Recent announcements</p>
+    </div>
+    <!-- Scrollable List -->
+    <div class="flex-1 overflow-y-auto p-0">
+        <div class="flex flex-col divide-y divide-slate-100 dark:divide-slate-800">
+            <!-- Alert 1 -->
+            <div class="p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer">
+                <div class="flex gap-3">
+                    <div class="mt-0.5 text-amber-500">
+                        <span class="material-symbols-outlined text-[20px]">warning</span>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <p class="text-slate-900 dark:text-white text-sm font-semibold">Submission Deadline</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed">The submission portal
+                            closes in exactly 2 hours. Make sure to commit your final code.</p>
+                        <p class="text-slate-400 dark:text-slate-600 text-[10px] mt-1">10 mins ago</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Alert 2 -->
+            <div class="p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer">
+                <div class="flex gap-3">
+                    <div class="mt-0.5 text-blue-500">
+                        <span class="material-symbols-outlined text-[20px]">info</span>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <p class="text-slate-900 dark:text-white text-sm font-semibold">Lunch is served!</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed">Pizza and drinks are now
+                            available in the main hall. Take a break!</p>
+                        <p class="text-slate-400 dark:text-slate-600 text-[10px] mt-1">45 mins ago</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Alert 3 -->
+            <div class="p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer">
+                <div class="flex gap-3">
+                    <div class="mt-0.5 text-purple-500">
+                        <span class="material-symbols-outlined text-[20px]">campaign</span>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <p class="text-slate-900 dark:text-white text-sm font-semibold">Mentor Session</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed">Cloud architecture mentors
+                            are available at Booth 4.</p>
+                        <p class="text-slate-400 dark:text-slate-600 text-[10px] mt-1">1h 20m ago</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Alert 4 -->
+            <div class="p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer">
+                <div class="flex gap-3">
+                    <div class="mt-0.5 text-emerald-500">
+                        <span class="material-symbols-outlined text-[20px]">check_circle</span>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <p class="text-slate-900 dark:text-white text-sm font-semibold">API Key Updated</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed">The main API key has been
+                            rotated. Check your dashboard.</p>
+                        <p class="text-slate-400 dark:text-slate-600 text-[10px] mt-1">3h ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="p-3 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+        <button class="w-full text-center text-xs text-primary font-bold uppercase tracking-wide">View All
+            Alerts</button>
+    </div>
+</div>

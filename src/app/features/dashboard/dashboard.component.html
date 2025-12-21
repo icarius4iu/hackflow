@@ -1,0 +1,46 @@
+﻿<div class="flex h-screen w-full">
+    <!-- Sidebar -->
+    <app-dashboard-sidebar></app-dashboard-sidebar>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col h-full overflow-hidden bg-background-light dark:bg-background-dark relative">
+        <!-- Mobile Header -->
+        <div
+            class="md:hidden flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-surface-darker">
+            <h1 class="text-lg font-bold text-slate-900 dark:text-white">HackFlow</h1>
+            <button class="text-slate-900 dark:text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto p-4 md:p-8 lg:px-12">
+            <div class="max-w-7xl mx-auto flex flex-col gap-8">
+                <!-- Page Heading -->
+                <app-dashboard-header [teamName]="'Null Pointers'"></app-dashboard-header>
+
+                <!-- Hero Section: Timer & Timeline -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <app-countdown-timer class="lg:col-span-8 h-full"></app-countdown-timer>
+                    <app-phase-timeline class="lg:col-span-4 h-full"></app-phase-timeline>
+                </div>
+
+                <!-- Bottom Grid: Quick Actions, Progress, Alerts -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                    <!-- Left Column: Quick Actions & Team Progress -->
+                    <div class="lg:col-span-2 flex flex-col gap-6">
+                        <app-quick-actions></app-quick-actions>
+                        <app-team-milestones></app-team-milestones>
+                    </div>
+
+                    <!-- Right Column: Alerts Card -->
+                    <!-- Note: The parent grid places this in the 3rd column. We just need to ensure it takes full height if needed -->
+                    <app-alerts class="flex flex-col h-full"></app-alerts>
+                </div>
+
+                <!-- Footer -->
+                <app-dashboard-footer></app-dashboard-footer>
+
+            </div>
+        </div>
+    </div>
+</div>
