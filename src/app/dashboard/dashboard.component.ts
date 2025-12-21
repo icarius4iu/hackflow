@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { DashboardSidebarComponent } from './components/dashboard-sidebar.component';
 import { DashboardHeaderComponent } from './components/dashboard-header.component';
 import { CountdownTimerComponent } from './components/countdown-timer.component';
@@ -11,6 +12,7 @@ import { DashboardFooterComponent } from './components/dashboard-footer.componen
 @Component({
     selector: 'app-dashboard',
     imports: [
+        RouterModule,
         DashboardSidebarComponent,
         DashboardHeaderComponent,
         CountdownTimerComponent,

@@ -16,10 +16,25 @@
             </div>
             <!-- Navigation -->
             <div class="flex flex-col gap-1">
-                <div
+                <div routerLink="/dashboard"
                     class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 dark:bg-primary text-primary dark:text-white cursor-pointer transition-colors">
                     <span class="material-symbols-outlined text-2xl">dashboard</span>
                     <p class="text-sm font-semibold leading-normal">Dashboard</p>
+                </div>
+                <div routerLink="/brainstorming"
+                    class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition-colors">
+                    <span class="material-symbols-outlined text-2xl">emoji_objects</span>
+                    <p class="text-sm font-medium leading-normal">Brainstorming</p>
+                </div>
+                <div routerLink="/delivery"
+                    class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition-colors">
+                    <span class="material-symbols-outlined text-2xl">local_shipping</span>
+                    <p class="text-sm font-medium leading-normal">Delivery</p>
+                </div>
+                <div routerLink="/kanban"
+                    class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition-colors">
+                    <span class="material-symbols-outlined text-2xl">view_kanban</span>
+                    <p class="text-sm font-medium leading-normal">Kanban</p>
                 </div>
                 <div
                     class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition-colors">

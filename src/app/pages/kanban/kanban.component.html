@@ -4,14 +4,9 @@
     <app-kanban-board-header></app-kanban-board-header>
     <div class="flex-1 overflow-x-auto overflow-y-hidden kanban-scroll p-6">
       <div class="flex h-full gap-6 min-w-max">
-        <app-kanban-column>
-          @for (item of [1,2,3]; track item) {
-            <app-kanban-card></app-kanban-card>
-          }
-        </app-kanban-column>
-        <app-kanban-column></app-kanban-column>
-        <app-kanban-column></app-kanban-column>
-        <app-kanban-column></app-kanban-column>
+        @for (column of kanbanData(); track column.id) {
+          <app-kanban-column [column]="column"></app-kanban-column>
+        }
       </div>
     </div>
   </div>
